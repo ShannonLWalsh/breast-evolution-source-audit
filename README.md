@@ -1,5 +1,7 @@
 # Reassessing the Evolution of Permanently Enlarged Human Breasts
 
+Repository: https://github.com/ShannonLWalsh/breast-evolution-source-audit
+
 **Shannon L. Walsh** · Independent Researcher · [ORCID](https://orcid.org/0009-0009-7755-0223)
 
 **Manuscript:** *Reassessing the Evolution of Permanently Enlarged Human Breasts: A Critical Response to Pawłowski and Żelaźniewicz (2021)*
@@ -59,3 +61,7 @@ The original papers, book chapters, and copyrighted supplements discussed in the
 ## Citation
 
 Walsh, S. L. (2026). *Reassessing the Evolution of Permanently Enlarged Human Breasts: A Critical Response to Pawłowski and Żelaźniewicz (2021)*. Preprint / critical commentary. The original study addressed is [Pawłowski & Żelaźniewicz (2021)](https://doi.org/10.1111/brv.12778). Add the actual aiXiv paper identifier or DOI after the first public submission; none has been invented in this repository.
+
+## Figure 1 readability revision
+
+The evidence-status boxes in Figure 1 are sized to provide bottom text clearance. To regenerate the corrected vector figure and manuscript, run `bash build/build_pdf.sh` from the repository root.

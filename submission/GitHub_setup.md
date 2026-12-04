@@ -1,8 +1,8 @@
-# GitHub repository setup — copy/paste
+# GitHub repository publication notes
 
-## Recommended new repository name
+## Repository URL
 
-`breast-evolution-source-audit`
+https://github.com/ShannonLWalsh/breast-evolution-source-audit
 
 ## Short description (repository About field)
 
@@ -18,11 +18,10 @@ This repository documents the source-level evidence audit underlying Shannon L. 
 
 ## Recommended upload procedure
 
-1. Create a public GitHub repository named `breast-evolution-source-audit` under the intended account. Do not initialize with a conflicting README.
-2. Extract the package ZIP and upload the **contents** of its top-level folder into the repository root.
-3. Check `README.md` and `SHA256SUMS.txt`; run the build once locally if possible.
-4. Approve a suitable license (e.g. CC BY 4.0 for the commentary; MIT for figure-generation code, if desired). No license has been assigned by this package.
-5. Copy the actual repository URL into the aiXiv metadata/comment field **after** it exists. Do not use a guessed URL as if already live.
+1. The repository has been created. Extract the package ZIP and upload the **contents** of its top-level folder into the repository root (or update the corresponding files if already present).
+2. Check `README.md` and `SHA256SUMS.txt`; run the build once locally if possible.
+3. Approve a suitable license (e.g. CC BY 4.0 for the commentary; MIT for figure-generation code, if desired). No license has been assigned by this package.
+4. Confirm the GitHub link in the manuscript opens the repository and that the reproducibility files have been uploaded before submitting to aiXiv.science.
 
 ## Suggested one-paragraph release note
 

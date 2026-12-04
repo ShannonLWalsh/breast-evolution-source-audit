@@ -25,13 +25,13 @@ coral, coral_edge = '#faebeb', '#b57c7c'
 green, green_edge = '#e9f4ed', '#6f9884'
 
 # All text is line-broken deliberately. Layout reproducible and fully inside boxes.
-def box(x, y, w, h, face, edge, heading, body, title_size=8.5, body_size=7.1):
+def box(x, y, w, h, face, edge, heading, body, title_size=8.5, body_size=7.1, body_top_offset=11.6):
     ax.add_patch(FancyBboxPatch((x, y), w, h,
                 boxstyle='round,pad=0.1,rounding_size=1.1', facecolor=face,
                 edgecolor=edge, linewidth=.95))
     ax.text(x + 2.0, y + h - 3.1, heading, ha='left', va='top',
             fontsize=title_size, color=navy, fontweight='bold', linespacing=1.13)
-    ax.text(x + 2.0, y + h - 11.6, body, ha='left', va='top',
+    ax.text(x + 2.0, y + h - body_top_offset, body, ha='left', va='top',
             fontsize=body_size, color=ink, linespacing=1.26)
 
 def arrow(a, b, color='#8c9ca8', linestyle='-'):
@@ -66,8 +66,10 @@ notes = [
     ('UNTESTED ORIGIN', 'Timing and absence of\nconcurrent mate-choice\nselection are unknown.', coral, coral_edge),
 ]
 for x, (head, body, face, edge) in zip(xs, notes):
-    box(x, 37.7, w, 18.0, face, edge, head, body, title_size=7.5, body_size=7.1)
-    # Status panels are directly aligned beneath their matching proposed stages.
+    box(x, 36.4, w, 19.3, face, edge, head, body, title_size=7.5, body_size=7.1, body_top_offset=8.8)
+    # Status panels have extra height and an elevated body baseline.  The
+    # body begins 2.8 data units above the default, with the rectangle
+    # extended 1.3 units down, leaving >=10pt optical bottom padding.
 
 box(2.4, 8.4, 95.1, 23.6, green, green_edge,
     'SUPPORTED CONTEMPORARY PHYSIOLOGY (not a test of the ancestral sequence)',

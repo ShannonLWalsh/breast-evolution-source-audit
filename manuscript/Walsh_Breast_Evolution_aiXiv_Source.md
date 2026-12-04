@@ -39,7 +39,7 @@ Pawłowski and Żelaźniewicz (2021) argue that permanent female breast enlargem
 
 Keywords: human breast evolution; sexual selection; evolutionary by-product; co-option; cross-cultural attractiveness; source interpretation; mammary adiposity; estradiol; dehydroepiandrosterone; critical review
 
-**Open materials.** A companion reproducibility package, prepared for GitHub release, contains the manuscript source, figure-generation code, a structured source-attribution table, and build instructions. Copyrighted source papers are not redistributed.
+**Open materials.** The [GitHub reproducibility repository](https://github.com/ShannonLWalsh/breast-evolution-source-audit) is designated for the manuscript source, Figure 1 code, qualitative source audit, and build instructions. Copyrighted third-party sources are excluded.
 
 \clearpage
 \setcounter{page}{1}
@@ -255,7 +255,7 @@ The defensible conclusion is therefore narrower than a rejection of the sexual-s
 
 # Open materials and reproducibility {.unnumbered}
 
-The companion package contains the manuscript source, Figure 1 generation code, a structured source-attribution table, and PDF build instructions. The audit table is a qualitative traceability aid, not an independently executable statistical replication or exhaustive verification of every referenced source. Copyrighted journal articles and book chapters are not redistributed; bibliographic information and available DOIs identify those materials for independent checking.
+**Reproducibility repository:** [https://github.com/ShannonLWalsh/breast-evolution-source-audit](https://github.com/ShannonLWalsh/breast-evolution-source-audit). It is designated for the manuscript source, Figure 1 generation code, the qualitative source-attribution table, and PDF build instructions. The audit is not an executable statistical replication or exhaustive verification of every source. Copyrighted third-party texts are excluded; available DOIs and bibliographic details support independent checking.
 
 
 **AI assistance and review status.** OpenAI ChatGPT was used substantively for source comparison, manuscript drafting and editing, the causal-evidence figure, and reproducibility packaging under human direction. The named human author retains responsibility for the accuracy and interpretation of the submitted work. AI-assisted analysis is not independent human peer review. This is a critical commentary, not a systematic review or quantitative replication.

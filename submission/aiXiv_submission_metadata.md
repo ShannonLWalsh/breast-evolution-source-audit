@@ -53,7 +53,7 @@ Pawłowski and Żelaźniewicz (2021) argue that permanent female breast enlargem
 
 Upload **only** `Walsh_Breast_Evolution_aiXiv_Preprint.pdf`. Do not upload the ZIP as a second paper or append the repository contents as 10+ pages of supplementary appendices. The submitted 19-page PDF already includes the causal-evidence figure, Table 1, footnotes, methodological scope and limitations, full bibliography, and AI assistance declaration.
 
-Publish the GitHub repository **before** the aiXiv submission so it can be linked in a field that accepts a URL or added to the paper's discussion. If aiXiv has no repository field, the human author can make a short public comment after posting, with the verified live URL. Do not insert a hypothetical repository URL into the PDF.
+The repository has now been created at **https://github.com/ShannonLWalsh/breast-evolution-source-audit**, and this URL is linked directly in the PDF. Upload the companion materials to GitHub before submitting the paper so that the link leads to useful files. Add the same URL to a repository field in aiXiv, if available.
 
 ## Step 4 — Compliance
 
@@ -63,7 +63,7 @@ Publish the GitHub repository **before** the aiXiv submission so it can be linke
 
 ## Optional short paper description / comments
 
-Critical commentary on Pawłowski & Żelaźniewicz (2021), *Biological Reviews* 96(6), 2794–2809, DOI 10.1111/brv.12778. The paper audits the evidentiary support for an evolutionary by-product account of permanent human breast enlargement, distinguishes source-attribution errors from theoretical uncertainty, and includes a causal-evidence figure. Companion source audit and figure build files are prepared for GitHub.
+Critical commentary on Pawłowski & Żelaźniewicz (2021), *Biological Reviews* 96(6), 2794–2809, DOI 10.1111/brv.12778. The paper audits the evidentiary support for an evolutionary by-product account of permanent human breast enlargement, distinguishes source-attribution errors from theoretical uncertainty, and includes a causal-evidence figure. Companion source audit and figure build files: https://github.com/ShannonLWalsh/breast-evolution-source-audit.
 
 ## Strategy learned from the prior aiXiv submission
 
