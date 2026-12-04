@@ -18,13 +18,15 @@ The central argument is narrower than either proving or disproving sexual select
 
 | Path | Purpose |
 |---|---|
-| `manuscript/Walsh_Breast_Evolution_aiXiv_Preprint.pdf` | Complete single-file, 19-page preprint, including Figure 1 and Table 1 |
+| `manuscript/Walsh_Breast_Evolution_aiXiv_Preprint.pdf` | Complete single-file revised preprint, including Figure 1, Table 1 and in-PDF audit protocol |
 | `manuscript/Walsh_Breast_Evolution_aiXiv_Source.md` | Editable source of the submitted manuscript |
 | `manuscript/header.tex` | LaTeX typesetting configuration |
 | `figures/figure1_causal_evidence.pdf` | Vector figure embedded in the manuscript |
 | `figures/figure1_causal_evidence.png` | High-resolution figure preview |
 | `scripts/generate_figure1.py` | Reproduces Figure 1 |
-| `data/source_audit_table.csv` | Structured qualitative inventory of twelve central and peripheral source issues |
+| `data/source_audit_table.csv` | Original structured inventory of twelve source issues |
+| `data/source_audit_traceable.csv` | Expanded twelve-claim audit ledger: review pages, primary-source locators, materiality, and limitations |
+| `data/AUDIT_METHOD.md` | Audit selection method, coverage, verification status, and reproducibility limits |
 | `build/build_pdf.sh` | Rebuilds the figure and preprint PDF |
 | `submission/aiXiv_submission_metadata.md` | Ready-to-paste aiXiv metadata and upload decisions |
 | `submission/GitHub_setup.md` | Repository description, topics, upload and release notes |
@@ -60,7 +62,11 @@ The original papers, book chapters, and copyrighted supplements discussed in the
 
 ## Citation
 
-Walsh, S. L. (2026). *Reassessing the Evolution of Permanently Enlarged Human Breasts: A Critical Response to Pawłowski and Żelaźniewicz (2021)*. Preprint / critical commentary. The original study addressed is [Pawłowski & Żelaźniewicz (2021)](https://doi.org/10.1111/brv.12778). Add the actual aiXiv paper identifier or DOI after the first public submission; none has been invented in this repository.
+Walsh, S. L. (2026). *Reassessing the Evolution of Permanently Enlarged Human Breasts: A Critical Response to Pawłowski and Żelaźniewicz (2021)*. Preprint / critical commentary. The original study addressed is [Pawłowski & Żelaźniewicz (2021)](https://doi.org/10.1111/brv.12778). Posted on aiXiv.science as **aixiv.261204.000004** (v1.0, 4 December 2026). This package prepares a targeted revised preprint; do not treat it as posted v1.1 until the platform confirms that version.
+
+## aiXiv v1.0 review and targeted revision
+
+The first aiXiv submission (aixiv.261204.000004) received an official AI review with rating 7. The revised manuscript gives an in-PDF summary of the audit selection method and source anchors, distinguishes the implications for three evolutionary-origin accounts, shortens an unsupported inference about Dettwyler-to-P&Ż textual transmission, and simplifies the Richelsen discussion without changing the quantitative comparisons. The full audit is in `data/source_audit_traceable.csv` and `data/AUDIT_METHOD.md`. **A reader does not need the repository to follow the paper’s central source-level claims.**
 
 ## Figure 1 readability revision
 

@@ -1,6 +1,6 @@
 # aiXiv.science submission metadata — ready to paste
 
-**Version prepared:** 4 December 2026  
+**Version prepared:** revised draft after the aiXiv v1.0 review (4 December 2026)  
 **Submission type:** Paper / Critical commentary (not a new experiment or a quantitative meta-analysis)  
 **PDF to upload:** `manuscript/Walsh_Breast_Evolution_aiXiv_Preprint.pdf` (the sole manuscript upload)
 
@@ -51,7 +51,7 @@ Pawłowski and Żelaźniewicz (2021) argue that permanent female breast enlargem
 
 ## Step 3 — File upload
 
-Upload **only** `Walsh_Breast_Evolution_aiXiv_Preprint.pdf`. Do not upload the ZIP as a second paper or append the repository contents as 10+ pages of supplementary appendices. The submitted 19-page PDF already includes the causal-evidence figure, Table 1, footnotes, methodological scope and limitations, full bibliography, and AI assistance declaration.
+Upload **only** `Walsh_Breast_Evolution_aiXiv_Preprint.pdf`. Do not upload the ZIP as a second paper or append the repository contents as 10+ pages of supplementary appendices. The submitted PDF already includes the causal-evidence figure, Table 1, footnotes, methodological scope and limitations, full bibliography, and AI assistance declaration.
 
 The repository has now been created at **https://github.com/ShannonLWalsh/breast-evolution-source-audit**, and this URL is linked directly in the PDF. Upload the companion materials to GitHub before submitting the paper so that the link leads to useful files. Add the same URL to a repository field in aiXiv, if available.
 
@@ -71,3 +71,11 @@ Critical commentary on Pawłowski & Żelaźniewicz (2021), *Biological Reviews* 
 - The official AI reviewer explicitly reported truncated supplied text even after an integrated PDF had been uploaded. This is evidence of an extraction/access limitation, **not** proof that every long paper will be truncated at the same point.
 - Keep all material needed to follow the central argument inside the primary article, but avoid repeating the same audit in a large appended supplement.
 - Review scores are not guaranteed and may change between versions for reasons unrelated to scientific merit. Respond only to checkable errors, not score optimization alone.
+
+## Revision context for aiXiv version upload
+
+The original aiXiv record is **aixiv.261204.000004**, v1.0, with official agent rating 7.
+
+Suggested revision note: “A narrowly scoped revision clarifies the purposive source-audit method and verification limits within the PDF, adds a concise comparison of by-product, original sexual-selection and mixed-origin explanations, shortens discussion of possible Dettwyler-to-Pawłowski textual transmission, and improves the Richelsen numerical explanation. A companion claim-level audit ledger is provided in GitHub; the manuscript remains self-contained.”
+
+Do not claim that v1.1 is published until the platform confirms the updated submission.
