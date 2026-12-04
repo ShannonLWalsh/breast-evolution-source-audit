@@ -176,7 +176,7 @@ Figure 1 summarizes the proposed causal-evolutionary chain and distinguishes lin
 
 It is entirely legitimate to propose this as a model. Estrogen-dependent mammary development, steroid conversion in peripheral tissues, and positive associations between total adiposity and breast volume are well supported; calling all of this physiology *untested* would be inaccurate. In contrast, the complete proposed sequence has not been directly tested for historical timing, sufficiency, or the counterfactual absence of simultaneous mate-choice selection. Those speculative transitions cannot be ranked above sexual-selection scenarios merely because some individual biochemical components are well known. The by-product hypothesis must specify why the relevant degree and timing of adipose accumulation occurred *specifically in the mammary region* and why analogous endocrine machinery in other primates did not yield the same phenotype. Correlated breast and body-fat growth, without identification of the causal architecture and differential selection, remains compatible with multiple histories.[^28]
 
-\Needspace{7\baselineskip}
+\Needspace{20\baselineskip}
 # Lactation, morbidity and reproductive costs
 
 \Needspace{7\baselineskip}
@@ -253,6 +253,7 @@ Correcting these matters changes the comparative evidentiary balance. Variation 
 The defensible conclusion is therefore narrower than a rejection of the sexual-selection pathway: simplistic universal-large-breast and honest-fecundity models are weak, while the historical priority of developmental by-product mechanisms over sexual selection remains unresolved. A pluralistic explanation involving selection on adiposity, tissue-specific developmental evolution and possible sexual selection before, during or after initial morphological change is consistent with current evidence, but its components cannot yet be ranked reliably. The strongest factual source problems warrant published correction or explicit qualification; the broader evolutionary claim warrants more balanced presentation, discriminating predictions and independent comparative tests. Ancillary claims deserve proportionate correction; none settles the origin question. Pending such tests, the by-product hypothesis remains a biologically conceivable but mechanistically underdetermined and evolutionarily untested account. The review's case against an original sexual-selection role relies partly on an overinterpretation of Ford and Beach's cross-cultural evidence and a weak, explicitly tentative inference from contemporary breast-size variation to ancestral selection. Correcting these arguments reduces the force of those particular objections without establishing that permanent breasts originally evolved through sexual selection.
 
 
+\Needspace{15\baselineskip}
 # Open materials and reproducibility {.unnumbered}
 
 **Reproducibility repository:** [https://github.com/ShannonLWalsh/breast-evolution-source-audit](https://github.com/ShannonLWalsh/breast-evolution-source-audit). It is designated for the manuscript source, Figure 1 generation code, the qualitative source-attribution table, and PDF build instructions. The audit is not an executable statistical replication or exhaustive verification of every source. Copyrighted third-party texts are excluded; available DOIs and bibliographic details support independent checking.
@@ -260,8 +261,7 @@ The defensible conclusion is therefore narrower than a rejection of the sexual-s
 
 **AI assistance and review status.** OpenAI ChatGPT was used substantively for source comparison, manuscript drafting and editing, the causal-evidence figure, and reproducibility packaging under human direction. The named human author retains responsibility for the accuracy and interpretation of the submitted work. AI-assisted analysis is not independent human peer review. This is a critical commentary, not a systematic review or quantitative replication.
 
-\clearpage
-
+\Needspace{10\baselineskip}
 # References {.unnumbered}
 
 1. Amir, L. H., & Donath, S. (2007). A systematic review of maternal obesity and breastfeeding intention, initiation and duration. *BMC Pregnancy and Childbirth, 7*, 9. https://doi.org/10.1186/1471-2393-7-9

@@ -65,3 +65,7 @@ Walsh, S. L. (2026). *Reassessing the Evolution of Permanently Enlarged Human Br
 ## Figure 1 readability revision
 
 The evidence-status boxes in Figure 1 are sized to provide bottom text clearance. To regenerate the corrected vector figure and manuscript, run `bash build/build_pdf.sh` from the repository root.
+
+## Layout quality assurance
+
+See `LAYOUT_QA.md` for the December 2026 pagination and hyperlink checks. The current PDF is 18 pages; scientific text and citations are unchanged.
